@@ -27,3 +27,6 @@ curl "https://getprizetrail.com/api/v1/sweepstakes?country=TW&ending_within_days
 - Product Hunt: https://www.producthunt.com/products/prizetrail
 
 PrizeTrail is not the organizer of any listed sweepstakes and does not enter on users' behalf. Eligibility and deadlines follow each organizer's official rules.
+
+## Build your own verified listing site
+PrizeTrail was built and is operated with AI agents. The generalized workflow — draft-review collection, country eligibility filtering, public agent API, GEO checklists — plus a runnable Cloudflare Worker + D1 code skeleton is available as the [AI Agent Verified Listing Site Kit](https://payhip.com/b/UI79v) (US$24, English + Traditional Chinese).
